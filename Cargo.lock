@@ -2731,6 +2731,16 @@ dependencies = [
 ]
 
 [[package]]
+name = "libloading"
+version = "0.8.9"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "d7c4b02199fee7c5d21a5ae7d8cfa79a6ef5bb2fc834d6e9058e89c825efdc55"
+dependencies = [
+ "cfg-if",
+ "windows-link",
+]
+
+[[package]]
 name = "libm"
 version = "0.2.16"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -5794,7 +5804,7 @@ dependencies = [
 
 [[package]]
 name = "warp-parse"
-version = "0.25.0"
+version = "0.23.6-E12"
 dependencies = [
  "anyhow",
  "chrono",
@@ -5832,6 +5842,7 @@ dependencies = [
  "wp-config",
  "wp-connector-api",
  "wp-connectors",
+ "wp-connectors-labs",
  "wp-engine",
  "wp-error",
  "wp-knowledge",
@@ -6662,6 +6673,30 @@ dependencies = [
  "wp-model-core",
  "wp-parse-api",
  "wp-specs",
+]
+
+[[package]]
+name = "wp-connectors-labs"
+version = "0.1.6"
+source = "git+https://github.com/wp-labs/wp-connectors-labs.git?tag=v0.1.6#eda366c987a24021c961d35ad5fb262d9a805125"
+dependencies = [
+ "async-trait",
+ "bytes",
+ "chrono",
+ "educe",
+ "hex",
+ "libloading",
+ "log",
+ "orion-error",
+ "orion_conf",
+ "serde",
+ "serde_json",
+ "thiserror 2.0.18",
+ "tokio",
+ "wp-conf-base",
+ "wp-connector-api",
+ "wp-log",
+ "wp-model-core",
 ]
 
 [[package]]
